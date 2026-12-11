@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Animated terminal session running StreamFetch dev server and downloading verified MP4">
+  <rect width="920" height="280" rx="14" fill="#0f172a" />
+  <!-- Window bar -->
+  <rect width="920" height="36" rx="14" fill="#1e293b" />
+  <rect y="20" width="920" height="16" fill="#1e293b" />
+  <circle cx="22" cy="18" r="5.5" fill="#ef4444" />
+  <circle cx="40" cy="18" r="5.5" fill="#f59e0b" />
+  <circle cx="58" cy="18" r="5.5" fill="#22c55e" />
+  <text x="460" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#94a3b8">
+    streamfetch — zsh — npm run dev
+  </text>
+
+  <!-- Terminal lines -->
+  <g font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">
+    <text x="24" y="68" fill="#38bdf8">$ npm install &amp;&amp; npm run dev</text>
+    <text x="24" y="92" fill="#94a3b8">Server running on http://0.0.0.0:3000</text>
+    <text x="24" y="122" fill="#e2e8f0">POST /api/info  200 OK  →  1080p MP4 (yt-dlp + FFmpeg) · 192 kbps MP3</text>
+    <text x="24" y="150" fill="#fbbf24">POST /api/download-ticket  →  job queued (mode: "job")</text>
+
+    <!-- Progress bar frame -->
+    <text x="24" y="184" fill="#cbd5e1">[yt-dlp + FFmpeg]</text>
+    <rect x="176" y="171" width="520" height="16" rx="4" fill="#1e293b" stroke="#334155" />
+    <rect x="178" y="173" width="0" height="12" rx="3" fill="#dc2626">
+      <animate attributeName="width" values="0;160;340;460;516;516;0" keyTimes="0;0.2;0.45;0.7;0.85;0.96;1" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="712" y="184" fill="#f8fafc">
+      <tspan>Muxing &amp; verifying...</tspan>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.2s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Verified status line -->
+    <text x="24" y="220" fill="#4ade80">
+      ✓ ffprobe verified: video + audio stream present, duration &gt; 0s
+      <animate attributeName="opacity" values="0.2;0.2;1;1;0.2" keyTimes="0;0.55;0.7;0.95;1" dur="4.8s" repeatCount="indefinite" />
+    </text>
+    <text x="24" y="246" fill="#cbd5e1">
+      GET /api/download/:ticketId  200 OK  Content-Disposition: attachment; filename="video.mp4"
+      <animate attributeName="opacity" values="0.2;0.2;1;1;0.2" keyTimes="0;0.65;0.8;0.95;1" dur="4.8s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Blinking cursor -->
+  <rect x="730" y="235" width="9" height="15" fill="#ef4444">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
+  </rect>
+</svg>

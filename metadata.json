@@ -1,0 +1,5 @@
+{
+  "name": "StreamFetch",
+  "description": "Real YouTube and media video downloader with format inspection, FFmpeg high-definition muxing, and audio extraction.",
+  "requestFramePermissions": []
+}
